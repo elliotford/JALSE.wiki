@@ -20,7 +20,7 @@
       * [[Creating an Action]]
       * [[When to use ActionChain]]
       * [[An Actions life cycle]]
-    * **[[Filtering Clusters and Agents]]
+    * **[[Filtering Clusters and Agents]]**
     * **Tags**
       * [[Reading Tags]]
     * **[[Other useful classes]]**
