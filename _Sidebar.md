@@ -22,6 +22,6 @@
       * [[An Actions life cycle]]
     * **Tags**
       * [[Reading Tags]]
-    * [[Other useful classes]]
-    * [[The future]]
+    * **[[Other useful classes]]**
+  * **[[The future]]**
     
