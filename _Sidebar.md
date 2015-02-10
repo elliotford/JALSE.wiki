@@ -1,5 +1,5 @@
-# Table of Contents
-
+### Table of Contents
+  * **[[Home]]**
   * **[[The Data Model]]**
   * **How to use**
     * **JALSE**
