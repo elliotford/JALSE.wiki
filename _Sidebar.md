@@ -1,6 +1,5 @@
 ### Table of Contents
   * **[[Home]]**
-  * **[[The Data Model]]**
   * **How to use**
     * **JALSE**
       * [[Creating a JALSE instance]]
