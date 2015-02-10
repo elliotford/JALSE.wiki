@@ -1,7 +1,7 @@
 # Table of Contents
 
   * **[[The Data Model]]**
-  * **Using JALSE**
+  * **How to use**
     * **JALSE**
       * [[Creating a JALSE instance]]
       * [[Ticking the Engine]]
