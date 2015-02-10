@@ -22,7 +22,8 @@
       * [[An Actions life cycle]]
     * **Tags**
       * [[Reading Tags]]
-    * **[[Filtering Clusters and Agents]]**
-    * **[[Other useful classes]]**
-  * **[[The future]]**
+    * **Other**
+      * [[Filtering Clusters and Agents]]
+      * [[Useful classes]]
+  * **[[Future changes]]**
     
