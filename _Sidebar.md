@@ -1,5 +1,5 @@
 ### Table of Contents
-  * **[[Home]]**
+  * **[[Overview]]**
   * **How to use**
     * **JALSE**
       * [[Creating a JALSE instance]]
