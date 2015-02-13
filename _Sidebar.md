@@ -2,7 +2,7 @@
   * **[[Home]]**
   * **How to use**
     * **JALSE**
-      * [[Building a JALSE instance]]
+      * [[Creating a JALSE instance]]
       * [[Ticking the Engine]]
     * **Cluster**
       * [[Creating a Cluster]]
