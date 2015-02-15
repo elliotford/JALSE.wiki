@@ -14,4 +14,7 @@ JALSE jalse = new JALSEBuilder().setTPS(30).setTotalThreads(1)
 	    .setClusterLimit(5).setAgentLimit(50).create();
 ```
 
-The builder uses its `DEFAULT_` constants as starting values so only the defining characteristics need to be set. It is possible to initialise JALSE with just these default values (`JALSE jalse = new JALSEBuilder().create();`).
+The builder uses its `DEFAULT_` constants as starting values so only the defining characteristics need to be set. It is possible to initialise JALSE with just these default values: 
+```java
+JALSE jalse = new JALSEBuilder().create();
+```
