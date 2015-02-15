@@ -5,7 +5,7 @@ engine.tick(); // Starts ticking the engine
 
 engine.pause(); // Stops the engine ticking temporarily.
 
-engine.stop(); // Stops the engine permanently (cancelling all scheduled Actions). 
+engine.stop(); // Stops the engine permanently (cancelling all Actions). 
 ```
 
 The state of the Engine can be found by calling `engine.getState()`. The below states are defined in Engine as constants:
