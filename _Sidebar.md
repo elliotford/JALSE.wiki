@@ -15,7 +15,7 @@
     * **Attribute**
       * [[Creating and getting an Attribute]]
       * [[Using existing or final classes]]
-      * [[Creating an AttributeListener]]
+      * [[Adding and removing an AttributeListener]]
     * **Action**
       * [[Creating, scheduling and cancelling an Action]]
       * [[When to use ActionChain]]
