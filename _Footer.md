@@ -1,0 +1,1 @@
+Check out the [HappyCows](https://github.com/Ellzord/JALSE-HappyCows) example project!
