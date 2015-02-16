@@ -4,8 +4,6 @@ void clusterCreated(Cluster c);
 
 void clusterKilled(Cluster c);
 ```
-It should be noted that when a Cluster is killed all methods but those defined in [Scheduler](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Scheduler.java) are still available.
-
 ClusterListeners should be added to a [JALSE](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/JALSE.java) instance but when only a single method is required [ClusterAdapter](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/ClusterAdapter.java) can also be used. ClusterAdapter is a convenience class that implements ClusterListener with dummy (empty) methods. Below is an example that outputs each new Clusters ID:
 ```java
 jalse.addClusterListener(new ClusterAdapter() {
