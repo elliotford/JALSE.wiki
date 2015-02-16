@@ -28,7 +28,7 @@ A Set containing all of the IDs of the Clusters within JALSE can be accessed:
 Set<UUID> clusterIDs = jalse.getClusterIDs();
 ```
 
-###Killing a Cluster
+### Killing a Cluster
 Clusters that are associated with a JALSE instance are considered to be alive. There are two ways to tell if a Cluster is alive (both at JALSE and at Cluster level):
 ```java
 UUID id; // Cluster ID
