@@ -1,4 +1,4 @@
-A [ClusterListener](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/ClusterListener.java) is a listener that is triggered when [Cluster](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/Cluster.java)s are created or killed (see [[Creating and getting a Cluster]]). To create a ClusterListener two methods must be implemented:
+A [ClusterListener](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/ClusterListener.java) is a listener that is triggered when [Cluster](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/Cluster.java)s are created or killed (see [[Creating, getting and killing a Cluster]]). To create a ClusterListener two methods must be implemented:
 ```java
 void clusterCreated(Cluster c);
 
