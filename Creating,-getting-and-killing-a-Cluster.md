@@ -1,4 +1,4 @@
-A [Cluster](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/Cluster.java) instance must be obtained through a [JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/JALSE.java) instance. Every Cluster has a unique ID and two Clusters with the same ID will be considered equal.
+A [Cluster](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/Cluster.java) instance must be obtained through a [JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/JALSE.java) instance. Every Cluster has a unique ID and two Clusters with the same ID will be considered equal. To listen for Cluster changes see [[Adding and Removing a ClusterListener]] and [[Adding and Removing an AttributeListener]].
 
 ###  Creating a Cluster
 A Cluster can be created from a JALSE instance (providing Cluster limits are met, see [[Creating a JALSE instance]]). There are two approaches to creating a Cluster. Firstly is when the ID of the Cluster is important or memorable (generally for specific processing or persistence):
