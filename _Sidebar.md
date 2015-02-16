@@ -9,7 +9,7 @@
       * [[Creating, getting and killing a Cluster]]
       * [[Creating a ClusterListener]]
     * **Agent**
-      * [[Creating and getting an Agent]]
+      * [[Creating, getting and killing an Agent]]
       * [[Creating an AgentListener]]
       * [[Creating an Agent type]]
     * **Attribute**
@@ -17,7 +17,7 @@
       * [[Using existing or final classes]]
       * [[Creating an AttributeListener]]
     * **Action**
-      * [[Creating and scheduling an Action]]
+      * [[Creating, scheduling and cancelling an Action]]
       * [[When to use ActionChain]]
       * [[An Actions life cycle]]
     * **Tags**
