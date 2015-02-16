@@ -13,7 +13,7 @@
       * [[Creating an AgentListener]]
       * [[Creating an Agent type]]
     * **Attribute**
-      * [[Creating and getting an Attribute]]
+      * [[Creating, getting and removing an Attribute]]
       * [[Using an existing class as an Attribute]]
       * [[Adding and removing an AttributeListener]]
     * **Action**
