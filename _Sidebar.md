@@ -14,7 +14,7 @@
       * [[Creating an Agent type]]
     * **Attribute**
       * [[Creating and getting an Attribute]]
-      * [[Using existing or final classes]]
+      * [[Using an existing class as an Attribute]]
       * [[Adding and removing an AttributeListener]]
     * **Action**
       * [[Creating, scheduling and cancelling an Action]]
