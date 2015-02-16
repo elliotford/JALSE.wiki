@@ -43,4 +43,4 @@ jalse.killCluster(id);
 	
 cluster.kill();
 ```
-It should be noted that when a Cluster is killed it can still be used but not to create [Agent](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/agents/Agent.java)s (see [[Creating, getting and killing an Agent]]) or schedule [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s (see [[Creating, scheduling and killing an Action]]). Killing a Cluster will also kill all of its Agents.
+It should be noted that when a Cluster is killed it can still be used but not to create [Agent](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/agents/Agent.java)s (see [[Creating, getting and killing an Agent]]) or schedule [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s (see [[Creating, scheduling and cancelling an Action]]). Killing a Cluster will also kill all of its Agents.
