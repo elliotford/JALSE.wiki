@@ -6,7 +6,7 @@
       * [[Creating a JALSE instance]]
       * [[Ticking the Engine]]
     * **Cluster**
-      * [[Creating and getting a Cluster]]
+      * [[Creating, getting and killing a Cluster]]
       * [[Creating a ClusterListener]]
     * **Agent**
       * [[Creating and getting an Agent]]
