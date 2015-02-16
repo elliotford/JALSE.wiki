@@ -24,6 +24,7 @@
       * [[Reading Tags]]
     * **Other**
       * [[Filtering Clusters and Agents]]
+      * [[Exceptions thrown by JALSE]]
       * [[Useful classes]]
   * **[[Future changes]]**
     
