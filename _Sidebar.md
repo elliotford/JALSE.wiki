@@ -7,7 +7,7 @@
       * [[Ticking the Engine]]
     * **Cluster**
       * [[Creating, getting and killing a Cluster]]
-      * [[Creating a ClusterListener]]
+      * [[Adding and removing a ClusterListener]]
     * **Agent**
       * [[Creating, getting and killing an Agent]]
       * [[Creating an AgentListener]]
