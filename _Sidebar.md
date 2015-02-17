@@ -9,9 +9,9 @@
       * [[Creating, getting and killing a Cluster]]
       * [[Adding and removing a ClusterListener]]
     * **Agent**
+      * [[Creating an Agent type]]
       * [[Creating, getting and killing an Agent]]
       * [[Creating an AgentListener]]
-      * [[Creating an Agent type]]
     * **Attribute**
       * [[Creating, getting and removing an Attribute]]
       * [[Using an existing class as an Attribute]]
