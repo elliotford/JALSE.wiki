@@ -1,29 +1,34 @@
 ### Table of Contents
   * **[[Home]]**
-  * **[[The data model]]**
+  * **[[JALSE data model]]**
   * **How to use**
-    * **JALSE**
-      * [[Creating a JALSE instance]]
-      * [[Ticking the Engine]]
-    * **Cluster**
-      * [[Creating, getting and killing a Cluster]]
-      * [[Adding and removing a ClusterListener]]
-    * **Agent**
-      * [[Creating, getting and killing an Agent]]
-      * [[Creating and using Agent types]]
-      * [[Creating an AgentListener]]
-    * **Attribute**
-      * [[Creating, getting and removing an Attribute]]
-      * [[Using an existing class as an Attribute]]
-      * [[Adding and removing an AttributeListener]]
-    * **Action**
-      * [[Creating, scheduling and cancelling an Action]]
-      * [[When to use ActionChain]]
-      * [[An Actions life cycle]]
+    * **Attributes**
+      * [[What are attributes?]]
+      * [[Creating an AttributeType]]
+	  * [[Adding, getting and removing attributes]]
+      * [[Creating an AttributeListener]]
+      * [[Using an AttributeSet]]
+    * **Entities**
+      * [[What is an Entity?]]
+      * [[Creating an Entity type]]
+	  * [[Creating, getting and killing entities]]
+	  * [[Transferring an Entity]]
+      * [[Creating an EntityListener]]
+	  * [[What is an EntityFactory]]
+      * [[Using an EntitySet]]
+      * [[Walking the Entity tree]]
+    * **Actions**
+      * [[What is an Action?]]
+      * [[Creating an Action]]
+	  * [[Scheduling, awaiting and cancelling actions]]
+      * [[Building multi-actions]]
+      * [[Picking a default ActionEngine implementation]]
     * **Tags**
-      * [[Reading Tags]]
-    * **Other**
-      * [[Filtering Clusters and Agents]]
-      * [[Useful classes]]
+      * [[What is a Tag?]]
+      * [[Reading Tag information]]	  
+    * **JALSE**
+      * [[What is a JALSE?]]
+      * [[Building a default JALSE instance]]
+	  * [[Extending JALSE]]
+  * **[[Example projects]]**
   * **[[Future changes]]**
-    
