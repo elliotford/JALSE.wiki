@@ -1,5 +1,6 @@
 ### Table of Contents
   * **[[Home]]**
+  * **[[Getting started]]**
   * **[[JALSE data model]]**
   * **How to use**
     * **Attributes**
@@ -30,5 +31,4 @@
       * [[What is a JALSE?]]
       * [[Building a default JALSE instance]]
       * [[Extending or customising JALSE]]
-  * **[[Example projects]]**
   * **[[Future changes]]**
