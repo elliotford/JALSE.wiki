@@ -8,7 +8,6 @@
       * [[Creating an AttributeType]]
       * [[Adding, getting and removing attributes]]
       * [[Creating an AttributeListener]]
-      * [[Using an AttributeSet]]
     * **Entities**
       * [[What is an Entity?]]
       * [[Creating an Entity type]]
@@ -16,7 +15,6 @@
       * [[Transferring an Entity]]
       * [[Creating an EntityListener]]
       * [[What is an EntityFactory]]
-      * [[Using an EntitySet]]
       * [[Walking the Entity tree]]
     * **Actions**
       * [[What is an Action?]]
