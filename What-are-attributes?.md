@@ -8,5 +8,13 @@ An AttributeType defines the value [Type](https://docs.oracle.com/javase/8/docs/
 An AttributeContainer is an ```interface``` that provides all the method definitions for adding, removing and retrieving attribute values. There is a default implementation provided, [DefaultAttributeContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/DefaultAttributeContainer.java), which is thread-safe and fully featured.
 
 ### What is an [AttributeListener](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/AttributeListener.java)?
+When attribute values are added, changed internally (manually fired) or removed an [AttributeEvent](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/AttributeEvent.java) is created and handed out to all [AttributeListener](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/AttributeListener.java)s matching the name and attribute type. There is an [AttributeAdapter](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/AttributeAdapter.java) listener provided with only empty methods for creating listeners with only certain methods (see [[Creating an AttributeListener]] for more information).
 
 ### Useful utility methods
+For some handy attribute related methods see [Attributes](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/Attributes.java) ([API docs for Attributes](http://ellzord.github.io/JALSE/docs/jalse/attributes/Attributes.html)):
+* Primitive AttributeTypes
+* Easy create named primitive AttributeType
+* Create unknown AttributeType
+* Easy create simple AttributeType
+* Empty AttributeContainer
+* UnmodifiableAttributeContainer
