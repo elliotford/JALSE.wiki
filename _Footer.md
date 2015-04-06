@@ -1,1 +1,1 @@
-Have a look at [HappyCows](https://github.com/Ellzord/JALSE-HappyCows) for an example project!
+Have a look at the example projects ([HappyCows](https://github.com/Ellzord/JALSE-HappyCows) and [Messengers](https://github.com/Ellzord/JALSE-Messengers))!
