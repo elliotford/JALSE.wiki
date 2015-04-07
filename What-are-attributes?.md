@@ -18,3 +18,5 @@ For some handy attribute related methods see [Attributes](https://github.com/Ell
 * Easy create simple AttributeType
 * Empty AttributeContainer
 * UnmodifiableAttributeContainer
+
+For recursive AttributeListeners see [Listeners](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/Listeners.java) ([API docs for Listeners](http://ellzord.github.io/JALSE/docs/jalse/listeners/Listeners.html)).
