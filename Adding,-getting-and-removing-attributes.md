@@ -27,8 +27,28 @@ or
 ```java
 Optional<String> optValue = container.getOptAttribute("username", Attributes.STRING_TYPE);
 ```
-There are NamedAttributeType equivalents: ```container.getAttribute(NamedAttributeType)``` and ```container.getOptAttribute(NamedAttributeType)```.
+There are NamedAttributeType equivalents: ```container.getAttribute(NamedAttributeType)``` and ```container.getOptAttribute(NamedAttributeType)```
+
+There are also ```container.hasAttribute(String, AttributeType)``` and ```container.hasAttribute(NamedAttributeType)``` for convenience.
 
 ### Removing attributes
+Removes an attribute (if any) associated to the name and type key.
+```java
+String oldValue = container.removeAttribute("username", Attributes.STRING_TYPE);
+```
+or
+```java
+Optional<String> optOldValue = container.removeOptAttribute("username", Attributes.STRING_TYPE);
+```
+There are NamedAttributeType equivalents: ```container.removeAttribute(NamedAttributeType)``` and ```container.removeOptAttribute(NamedAttributeType)```.
 
 ### Using multiple attributes
+An AttributeContainer can be used much like a [Collection](http://docs.oracle.com/javase/8/docs/api/java/util/Collection.html).
+
+Total attribute count: ```container.getAttributeCount()```
+Stream attributes: ```container.StreamAttributes()```
+All attributes ([Set](http://docs.oracle.com/javase/8/docs/api/java/util/Set.html)): ```container.getAttributes()```
+All attribute names: ```container.getAttributeNames()```
+All attribute types for a name: ```container.getAttributeTypes("username")```
+Add all attributes from another container: ```container.addAllAttributes(otherContainer)```
+Remove all attributes: ```container.removeAttributes()```
