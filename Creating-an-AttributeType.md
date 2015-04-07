@@ -43,3 +43,6 @@ For named unknown types ```Attributes.newNamedUnknownType(Type)``` can be used:
 Type type; // Some (generic) type.
 NamedAttributeType<Object> masterType = Attributes.newNamedUnknownType("master", type);
 ```
+
+### Sparing the JVM
+Within the JALSE model there are many situations where an AttributeType may be created potentially 1000s of times a second - it is recommended that these are either stored as constants. This saves object creation needlessly and keeps the code organised (NamedAttributeType).
