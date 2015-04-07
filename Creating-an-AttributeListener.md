@@ -68,11 +68,11 @@ AttributeContainer offers similar management of AttributeListeners as is does to
 
 All listener names: ```container.getAttributeListenerNames()```
 
-All listener types: ```container.getAttributeListenerTypes()```
+All listener types: ```container.getAttributeListenerTypes("username")```
 
-All listeners for name and type: ```container.getAttributeListeners("name", Attributes.STRING_TYPE)```
+All listeners for name and type: ```container.getAttributeListeners("username", Attributes.STRING_TYPE)```
 
-Remove all listeners for name and type: ```container.removeAttributeListeners("name", Attributes.STRING_TYPE)```
+Remove all listeners for name and type: ```container.removeAttributeListeners("username", Attributes.STRING_TYPE)```
 
 Add all listeners from another container: ```container.addAllAttributeListeners(otherContainer)```
 
