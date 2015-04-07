@@ -8,7 +8,7 @@ AttributeContainer container = new DefaultAttributeContainer();
 AttributeContainer uses a attribute name with an [AttributeType]() or [NamedAttributeType]() for a unique key (see [[Creating an AttributeType]]). When attributes are added, changed or move they trigger listener events (see [[Creating an AttributeListener]]).
 
 ### Adding attributes
-Adding an attribute assigns a value to the name and type key. This will replace the previously associated value.
+Adding an attribute assigns a value to the name and type key. This will replace the previously associated value. These should not be null!
 ```java
 String previous = container.addAttribute("username", Attributes.STRING_TYPE, "Ellzord");
 ```
@@ -19,6 +19,15 @@ Optional<String> optPrevious = container.addOptAttribute("username", Attributes.
 There are NamedAttributeType equivalents: ```container.addAttribute(NamedAttributeType, Object)``` and ```container.addOptAttribute(NamedAttributeType, Object)```.
 
 ### Getting attributes
+Gets an attribute (if any) associated to the name and type key.
+```java
+String value = container.getAttribute("username", Attributes.STRING_TYPE);
+```
+or
+```java
+Optional<String> optValue = container.getOptAttribute("username", Attributes.STRING_TYPE);
+```
+There are NamedAttributeType equivalents: ```container.getAttribute(NamedAttributeType)``` and ```container.getOptAttribute(NamedAttributeType)```.
 
 ### Removing attributes
 
