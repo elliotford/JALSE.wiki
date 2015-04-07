@@ -8,7 +8,7 @@ AttributeContainer container = new DefaultAttributeContainer();
 AttributeContainer uses a attribute name with an [AttributeType]() or [NamedAttributeType]() for a unique key (see [[Creating an AttributeType]]). When attributes are added, changed or move they trigger listener events (see [[Creating an AttributeListener]]).
 
 ### Adding attributes
-Adding an attribute assigns a value to the name and type key. This will replace the previously associated value. These should not be null!
+Adding an attribute assigns a value to the name and type key. This will replace the previously associated value.
 ```java
 String previous = container.addAttribute("username", Attributes.STRING_TYPE, "Ellzord");
 ```
