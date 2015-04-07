@@ -43,7 +43,7 @@ container.addAttributeListener("username", Attributes.STRING_TYPE, listener);
 ```
 There is a [NamedAttributeType](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/NamedAttributeType.java) equivalent: ```container.addAttributeListener(NamedAttributeType, AttributeListener)```. 
 
-### Triggering an internal change
+### Triggering for an internal change
 Some attributes are not immutable but it is still useful to know that they have changed. This has to be a manual process:
 ```java
 AttributeContainer container = /* See above */
