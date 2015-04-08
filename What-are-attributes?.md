@@ -17,6 +17,6 @@ For some handy attribute related methods see [Attributes](https://github.com/Ell
 * Create unknown AttributeType
 * Easy create simple AttributeType
 * Empty AttributeContainer
-* UnmodifiableAttributeContainer
+* Unmodifiable AttributeContainer
 
 For recursive AttributeListeners see [Listeners](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/Listeners.java) ([API docs for Listeners](http://ellzord.github.io/JALSE/docs/jalse/listeners/Listeners.html)).
