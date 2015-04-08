@@ -7,7 +7,7 @@ An entity type is a subclass of [Entity](https://github.com/Ellzord/JALSE/blob/m
 ### What is an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java)?
 An EntityContainer is an Entity store that can also create and transfer entities. There is a default implementation available: [DefaultEntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/DefaultEntityContainer.java).
 
-### What is an [EntityListener](
+### What is an [EntityListener]()?
 
 ### What is an [EntityFactory](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityFactory.java)?
 Each EntityContainer is backed by an EntityFactory which provides controls the addition or removal of entities from the entity tree. There should only be one factory instance per tree - by default JALSE uses [DefaultEntityFactory](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/DefaultEntityFactory.java) and it creates [DefaultEntity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/DefaultEntity.java) instances.
