@@ -1,8 +1,8 @@
 ### What makes the tree
-An [EntityContainer]() can create and store many entities and an [Entity]() is also an [EntityContainer](). This creates a tree structure that can be traversed using an [EntityVisitor]().
+An [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) can create and store many entities and an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) is also an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java). This creates a tree structure that can be traversed using an [EntityVisitor](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityVisitor.java).
 
-### Creating an [EntityVisitor]()
-A visitor will ```visit``` each entity within the tree at each level (breadth) and the returning [EntityVisitResult]() will determine the next action for the walker.
+### Creating an [EntityVisitor](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityVisitor.java)
+A visitor will ```visit``` each [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) within the tree at each level (breadth) and the returning [EntityVisitResult](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityVisitor.java) will determine the next action for the walker.
 
 Result states:
   1. ```EntityVisitResult.CONTUNUE```: Continue to process this sub-tree.
@@ -49,6 +49,6 @@ Get the total entity count: ```Entities.getEntityCountRecursively(container)```
 Get all the entity IDs: ```Entities.getEntityIDsRecursively(container)```
 
 ### Potential issues
-* It is worth noting that walking the [Entity]() tree works from the entity that was selected and down so to get the whole tree the top-level entity should be the starting point.
+* It is worth noting that walking the [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) tree works from the entity that was selected and down so to get the whole tree the top-level entity should be the starting point.
 * Walking the tree while transfers are in progress could yield interesting results in concurrent application.
-* [Entity](), [EntityContainer]() and [EntityFactory]() can have custom implementations that may allow for infinite loops.
+* [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java), [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) and [EntityFactory](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityFactory.java)can have custom implementations that may allow for infinite loops.
