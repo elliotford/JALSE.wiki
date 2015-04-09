@@ -21,7 +21,7 @@
       * [[Creating an Action]]
       * [[Scheduling, awaiting and cancelling actions]]
       * [[Building multi-actions]]
-      * [[Picking a default ActionEngine implementation]]
+      * [[Picking an ActionEngine implementation]]
     * **Tags**
       * [[What is a Tag?]]
       * [[Reading Tag information]]	  
