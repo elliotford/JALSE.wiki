@@ -47,7 +47,7 @@ An AttributeContainer can be used much like a [Collection](http://docs.oracle.co
 
 Total attribute count: ```container.getAttributeCount()```
 
-Stream attributes: ```container.StreamAttributes()```
+Stream attributes: ```container.streamAttributes()```
 
 All attributes ([Set](http://docs.oracle.com/javase/8/docs/api/java/util/Set.html)): ```container.getAttributes()```
 
