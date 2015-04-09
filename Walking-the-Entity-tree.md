@@ -40,6 +40,13 @@ Stream<Entity> depthExitingStream = Entities.walkEntities(container, 2); // Max 
 The last two methods create a lazy initialised stream of entities by walking the tree (this could be considered a recursive entity stream). Like the first two examples the last example is also breadth-depth exiting.
 
 ### Utility methods using the Entity walker.
+Like the other walking utility methods these are available from [Entities](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entities.java) ([API docs for Entities](http://ellzord.github.io/JALSE/docs/jalse/entities/Entities.html)).
+
+Check if an entity is in the tree: ```Entities.findEntityRecursively(container, /* Some ID */)```
+
+Get the total entity count: ```Entities.getEntityCountRecursively(container)```
+
+Get all the entity IDs: ```Entities.getEntityIDsRecursively(container)```
 
 ### Potential issues
 * It is worth noting that walking the [Entity]() tree works from the entity that was selected and down so to get the whole tree the top-level entity should be the starting point.
