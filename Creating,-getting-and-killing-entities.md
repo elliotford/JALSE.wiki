@@ -1,5 +1,5 @@
 ### What is an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java)?
-An [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/EntityContainer.html)) is a store for entities. An [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) is also an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) (tree structure). JALSE offers a default implementation of EntityContainer, [DefaultEntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/DefaultEntityContainer.java), which can also be used to create your own Entity implementation.
+An [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/EntityContainer.html)) is a store for entities. An [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) is also an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) (tree structure). JALSE offers a default implementation of [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java), [DefaultEntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/DefaultEntityContainer.java), which can also be used to create your own [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) implementation.
 
 ```java
 EntityContainer container = new DefaultEntityContainer();
@@ -9,7 +9,7 @@ When entities are created, transferred or killed they trigger listener events (s
 ### Creating enitites
 Creating an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) will create the entity via the [EntityFactory](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityFactory.java) then assign it to this container. When an entity is created it can be assigned a type and handed attributes and listeners before its creation event is triggered in the container. 
 The ```newEntity``` method is overloaded:
-  1. Specific UUID or random UUID.
+  1. Specific [UUID](http://docs.oracle.com/javase/8/docs/api/java/util/UUID.html) or random [UUID](http://docs.oracle.com/javase/8/docs/api/java/util/UUID.html).
   2. Type to be marked as or no type.
   3. Starting attributes or no attributes.
 
