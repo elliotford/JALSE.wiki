@@ -18,7 +18,10 @@ EntityContainer dest = /* Destination */
 src.transferEntity(id, dest);
 ```
 
-This transfer should really call ```container.receiveEntity(Entity)``` but it depends on the implementation ([DefaultEntityContainer]() does).
+This transfer should really call ```container.receiveEntity(Entity)``` but it depends on the implementation ([DefaultEntityContainer]() does). 
+
+### When it comes to listeners
+An [EntityListener]() methods are triggered when the entity tree is manipulated. ```entityTransferred(EventEvent)``` is fired when an entity is transferred within the tree. ```entityReceived(EntityEvent)``` is fired when an entity is received externally. Ultimately it is down to the [EntityContainer]() implementation but the above is the desired behaviour.
 
 ### Additional information
 For more information see [[What is an EntityFactory]].
