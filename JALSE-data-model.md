@@ -3,7 +3,7 @@ JALSE is spilt up into 4 major components [Attributes](https://github.com/Ellzor
 
 ### What are Attributes, Entities, Actions and Tags?
 * [[What are attributes?]]
-* [[What are entities?]]
+* [[What is an Entity?]]
 * [[What are actions?]]
 * [[What are tags?]]
 
