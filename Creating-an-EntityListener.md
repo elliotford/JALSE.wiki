@@ -1,7 +1,7 @@
 ### What is an [EntityListener](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/EntityListener.java)?
 An [EntityListener](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/EntityListener.java) is a listener that is fired upon creation, transfer or death of an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) within in an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) (see [[Creating, getting and killing entities]] and [[Transferring an Entity]]). When a listener method is fired an [EntityEvent](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/listeners/EntityEvent.java) is created and supplied for the trigger.
 
-### What is an [EntityEvent](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityEvent.java)
+### What is an [EntityEvent]?(https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityEvent.java)
 An [EntityEvent](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityEvent.java) contains all the information about the specific trigger event. An event contains the [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) and the container that this event was fired from (which could be an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java)).
 
 ### Creating a listener
