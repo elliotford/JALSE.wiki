@@ -79,6 +79,4 @@ All entities ('cast' to type): ```container.getEntitiesAsType(Animal.class);```
 
 All entity IDs: ```container.getEntityIDs()```
 
-All attribute types for a name: ```container.getAttributeTypes("username")```
-
-Kills all entities: ```container.killEntities()```
+Kill all entities: ```container.killEntities()```
