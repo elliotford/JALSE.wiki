@@ -7,7 +7,7 @@ EntityContainer container = new DefaultEntityContainer();
 When entities are created, transferred or killed they trigger listener events (see [[Creating an EntityListener]]).
 
 ### Creating enitites
-Creating an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) will create the entity via the [EntityFactory](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityFactory.java) then assign it to this container. When an entity is created it can be assigned a type and handed attributes and listeners before its creation event is triggered in the container. 
+Creating an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) will create the entity via the [EntityFactory](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityFactory.java) then assign it to this container. When an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) is created it can be assigned a type and handed attributes and listeners before its creation event is triggered in the container. 
 The ```newEntity``` method is overloaded:
   1. Specific [UUID](http://docs.oracle.com/javase/8/docs/api/java/util/UUID.html) or random [UUID](http://docs.oracle.com/javase/8/docs/api/java/util/UUID.html).
   2. Type to be marked as or no type.
