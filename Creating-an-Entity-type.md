@@ -44,7 +44,7 @@ public interface Friend extends Entity {
 
 Entities can manage other entities (which may be typed).
 ```java
-public interface Friend extends Entity {
+public interface FriendshipCircle extends Entity {
 
   @StreamEnitites
   Stream<Friend> streamFriends();
