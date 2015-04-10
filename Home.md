@@ -1,3 +1,14 @@
 ### How to use this wiki
-JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/attributes), [entities](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/entities), [actions](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/actions) and [tags](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags) and each of these components can be individually - this is reflected in this wiki. The TOC (right) will break up each of these 4 main sections into smaller chunks (mostly made up of code snippets). Additionally the two other sections to watch are [[Extending or customising JALSE]] and [[Future changes]].
+JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/attributes), [entities](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/entities), [actions](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/actions) and [tags](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags) and each of these components can be individually - this is reflected in this wiki. The TOC (right) will break up each of these 4 main sections into smaller chunks (mostly made up of code snippets).
 
+### What are Attributes, Entities, Actions and Tags?
+* [[What are attributes?]]
+* [[What is an Entity?]]
+* [[What are actions?]]
+* [[What are tags?]]
+
+### Changing what's under the hood
+By default JALSE works out of the box (providing many default implementations) - this coupled by the separation of the above 4 main sections means these components can often be swapped out in singularity (see [[Extending or customising JALSE]] for more information).
+
+### The future
+See [[Future changes]]!
