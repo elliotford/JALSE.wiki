@@ -5,12 +5,12 @@ This is a subclass of [Entity](https://github.com/Ellzord/JALSE/blob/master/JALS
 An Entity type is a subclass of the ```interface``` [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) (see [EntityProxies API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/EntityProxies.html)).
 
 An [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) subclass can have the following method definitions: 
-  1. Setting an Attribute of type (will remove if argument passed is null).
+  1. Setting an Attribute of type (will remove if argument passed is ```null```).
   2. Getting an Attribute of type. 
   3. Getting an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) as type. 
   4. Creating a new [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) of type. 
-  5. Getting a Set of all of the child entities of or as type.
-  6. Getting a Stream of all of the child entities of or as type.
+  5. Getting a [Set](http://docs.oracle.com/javase/8/docs/api/java/util/Set.html) of all of the child entities of or as type.
+  6. Getting a [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html) of all of the child entities of or as type.
 
 For an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) proxy to be created the type be validated: 
   1. All attributes types must not be primitives (can be null).
