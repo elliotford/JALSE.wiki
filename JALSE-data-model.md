@@ -7,6 +7,9 @@ JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzor
 * [[What are actions?]]
 * [[What are tags?]]
 
+### Tree root
+[[What is a JALSE?]]
+
 ### Model Key
 ![Model key](https://github.com/Ellzord/JALSE/blob/master/jalse-model-key.png)
 
