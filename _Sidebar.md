@@ -19,14 +19,15 @@
     * **Actions**
       * [[What is an Action?]]
       * [[Creating an Action]]
-      * [[Scheduling, awaiting and cancelling actions]]
-      * [[Building multi-actions]]
       * [[Picking an ActionEngine implementation]]
+      * [[Scheduling, awaiting and cancelling actions]]
+      * [[Using an ActionScheduler]]
+      * [[Building multi-actions]]
     * **Tags**
       * [[What is a Tag?]]
       * [[Reading Tag information]]	  
     * **JALSE**
       * [[What is a JALSE?]]
-      * [[Building a default JALSE instance]]
+      * [[Building a JALSE instance]]
       * [[Extending or customising JALSE]]
   * **[[Future changes]]**
