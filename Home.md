@@ -8,7 +8,7 @@ JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzor
 * [[What are tags?]]
 
 ### Tree root
-A [JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/JALSE.java) instance is the root of the tree - this can be used to create the top level entities, process the entire tree and control the [ActionEngine](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/actions/ActionEngine.java) (see [[What is a JALSE]] for more information).
+A [JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/JALSE.java) instance is the root of the tree - this can be used to create the top level entities, process the entire tree and control the [ActionEngine](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/actions/ActionEngine.java) (see [[What is a JALSE?]] for more information).
 
 ### Changing what's under the hood
 By default JALSE works out of the box (providing many default implementations) - this coupled by the separation of the above 4 main sections means these components can often be swapped out in singularity (see [[Extending or customising JALSE]] for more information).
