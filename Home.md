@@ -4,8 +4,8 @@ JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzor
 ### What are Attributes, Entities, Actions and Tags?
 * [[What are attributes?]]
 * [[What is an Entity?]]
-* [[What are actions?]]
-* [[What are tags?]]
+* [[What is an Action?]]
+* [[What is a Tag?]]
 
 ### Tree root
 A [JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/JALSE.java) instance is the root of the tree - this can be used to create the top level entities, process the entire tree and control the [ActionEngine](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/actions/ActionEngine.java) (see [[What is a JALSE?]] for more information).
