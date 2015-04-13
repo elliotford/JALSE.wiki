@@ -1,7 +1,7 @@
 ### Overview
 An [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java) is similar to [Runnable](http://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) in the sense it is used to perform work and is ran some time in the future. [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s are handed a an [ActionContext](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/ActionContext.java) that can be used schedule, cancel and retrieve additional information for processing. 
 
-To see how to create an action see [[Creating an Action]] and to see how to build multi-actions see [[building multi-actions]].
+For how to create actions see [[Creating an Action]] and for how to a build multi-action see [[building multi-actions]].
 
 ### What is an [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/ActionEngine.java)?
 An [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/ActionEngine.java) is used to schedule and execute [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s. It does this by providing an [ActionContext](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/ActionContext.java) bound to that [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java) and the engine itself (see [[Scheduling, awaiting and cancelling actions]] for more information).
