@@ -7,7 +7,7 @@ An [ActionContext](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/
 ### Creating the [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)
 [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s have a type argument ```T``` that represents the actors type (can be ```?``` for unknown or no actor). This allows the [ActionContext](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/ActionContext.java) to provided a typed actor reference. The below example will output whatever text actor is bound:
 ```java
-public class SayAction implements Action<String> {
+public class PrintTextAction implements Action<String> {
 
     public void perform(ActionContext<String> context) {
         System.out.println(context.getActor());
