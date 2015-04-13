@@ -38,7 +38,7 @@ This will associate the listener to the supplied attribute name and type.
 ```java
 AttributeListener<String> listener = /* See above */
 
-[AttributeContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/AttributeContainer.java) container = new DefaultAttributeContainer();
+AttributeContainer container = new DefaultAttributeContainer();
 container.addAttributeListener("username", Attributes.STRING_TYPE, listener);
 ```
 There is a [NamedAttributeType](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/NamedAttributeType.java) equivalent: ```container.addAttributeListener(NamedAttributeType, AttributeListener)```. 
