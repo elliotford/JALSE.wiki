@@ -16,9 +16,7 @@ public class PrintTextAction implements Action<String> {
 ```
 [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java) is a functional ```interface``` so the above could be defined as:
 ```java
-Action<?> action = c -> { 
-   System.out.println(c.getActor());
-};
+Action<?> action = c -> System.out.println(c.getActor());
 ```
 
 ### Executing the [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)
