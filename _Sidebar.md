@@ -24,8 +24,7 @@
       * [[Using an ActionScheduler]]
       * [[Building multi-actions]]
     * **Tags**
-      * [[What is a Tag?]]
-      * [[Reading Tag information]]	  
+      * [[What is a Tag?]]  
     * **JALSE**
       * [[What is a JALSE?]]
       * [[Building a JALSE instance]]
