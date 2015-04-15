@@ -10,7 +10,7 @@ The default JALSE implementations currently only use the following [Tag](https:/
 ### What is a [Taggable](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Taggable.java)?
 A [Taggable](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Taggable.java) is a [Tag](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Tag.java) store providing read only access. This is so the [Tag](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Tag.java)s can be read and not manipulated as they represent state. See below for usage:
 ```java
-Taggable taggable = /* Taggable impl */
+Taggable taggable = /* Some Taggable */
 
 // Set to iterate through
 Set<Tag> tags = taggable.getTags();
