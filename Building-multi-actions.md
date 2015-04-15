@@ -13,7 +13,7 @@ A simple [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/a
 [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s can be scheduled and then awaited during execution of the multi-action: ```MultiActionBuilder.thenScheduleAndAwait(Action)``` or ```MultiActionBuilder.thenScheduleAndAwait(List)```.
 
 ### An example multi-action
-Below is an example multi-action that combines simple https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.javas that print out numbers:
+Below is an example multi-action that combines simple [Action](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/actions/Action.java)s that print out numbers:
 ```java
 Action<?> a1 = c -> System.out.println(1);
 Action<?> a2 = c -> System.out.println(2);
