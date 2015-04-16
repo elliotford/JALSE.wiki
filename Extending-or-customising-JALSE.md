@@ -10,6 +10,7 @@ The default [AttributeContainer]() implementation is [DefaultAttributeContainer]
 The default [ActionEngine]() implementations and creating a custom one is covered in [[Picking an ActionEngine implementation]]. [Actions]() (see [API docs]()) provides handy utility methods for a variety of [Action]() related functionality.
 
 ### Creating a custom [EntityFactory]()
+The default [EntityFactory]() implementation is [DefaultEntityFactory]() - this factory uses the common pool engine (see [[Picking an ActionEngine implementation]]) and creates [DefaultEntity]() instances. The factory handles creating, transferring and killing entities so tree control starts here. [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
 
 ### Creating a custom [Entity]()
 
