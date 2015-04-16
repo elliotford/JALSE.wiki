@@ -5,7 +5,7 @@
 ### [Tag](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Tag.java)s currently in use
 The default JALSE implementations currently only use the following [Tag](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Tag.java)s:
 * [EntityType](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/EntityType.java) for marking an [Entity](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/Entity.java) as a type.
-* [Parent](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Parent.java) for keeping track of the parent [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) [UUID](http://docs.oracle.com/javase/8/docs/api/java/util/UUID.html).
+* [Parent](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Parent.java) for keeping track of the parent [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/entities/EntityContainer.java) ID.
 
 ### What is a [Taggable](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Taggable.java)?
 A [Taggable](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Taggable.java) is a [Tag](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Tag.java) store providing read only access. This is so the [Tag](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags/Tag.java)s can be read and not manipulated as they represent state. See below for usage:
