@@ -6,7 +6,7 @@ JALSEBuilder builder = JALSEBuilder.newBuilder();
 ```
 
 ### Setting the ID
-[JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/JALSE.java) is an [Identifiable]() so it must have an ID:
+[JALSE](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/JALSE.java) is an [Identifiable](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/misc/Identifiable.java) so it must have an ID:
 ```java
 // Random ID
 builder.setRandomID();
