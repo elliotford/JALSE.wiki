@@ -13,17 +13,18 @@ The default [ActionEngine]() implementations and creating a custom one is covere
 The default [EntityFactory]() implementation is [DefaultEntityFactory]() - this factory uses the common pool engine (see [[Picking an ActionEngine implementation]]) and creates [DefaultEntity]() instances. The factory handles creating, transferring and killing entities so tree control starts here. [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
 
 ### Creating a custom [Entity]()
-The default [Entity]() implementation is [DefaultEntity]() (supplied by [DefaultEntityFactory]()). It is built using [DefaultAttributeContainer](), [DefaultEntityContainer](), [DefaultActionScheduler]() and [TagTypeSet]() - all ```protected``` fields. [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
+The default [Entity]() implementation is [DefaultEntity]() (supplied by [DefaultEntityFactory]()). It is built using [DefaultAttributeContainer](), [DefaultEntityContainer](), [DefaultActionScheduler]() and [TagTypeSet]() - all ```protected``` fields.
 
 ### Creating a custom [EntityContainer]()
-The default [EntityContainer]() implementation is [DefaultEntityContainer]()
+The default [EntityContainer]() implementation is [DefaultEntityContainer](). This is used by [JALSE]() and is the top level container.
 
 ### Creating a custom [Taggable]()
+There is no default [Taggable]() implementation but [TagTypeSet]() is provided for handling [Tag]()s by type.
 
 ### Useful utilities
-* [Attributes]() (see [API docs]()) provides handy utility methods for both [AttributeType]() and [NamedAttributeType]().
-* [Actions]() (see [API docs]()) provides handy utility methods for a variety of [Action]() related functionality.
-* [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
+* [Attributes]() (see [API docs]()) for both [AttributeType]() and [NamedAttributeType]() related functionality.
+* [Actions]() (see [API docs]()) for a variety of [Action]() related functionality.
+* [Entities]() (see [API docs]()) for [Entity]() related functionality.
 
 ### Using the custom implementations
 
