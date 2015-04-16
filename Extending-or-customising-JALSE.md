@@ -29,4 +29,8 @@ There is no default [Taggable]() implementation but [TagTypeSet]() is provided f
 ### Using the custom implementations
 [JALSE]() takes in both [ActionEngine]() and [EntityFactory]() as arguments so different implementations can be used with minimal effort (see [JALSEBuilder]()). It means that you may change just the bits you care about - such as what executes the [Action]()s or what [Entity]() instance is created without affecting how JALSE is used externally.
 
-### Example custom implementations
+### Ideas for custom implementations
+* RMI [ActionEngine]()
+* RMI [Entity]()
+* Cached [AttributeContainer]()
+* DB [AttributeContainer]()
