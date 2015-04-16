@@ -4,19 +4,26 @@ JALSE was designed with modular abstraction in mind. Each of the core components
 The most common use-case for customisation is the backing [Entity]() and [EntityFactory]() implementation.
 
 ### Creating a custom [AttributeContainer]()
-The default [AttributeContainer]() implementation is [DefaultAttributeContainer](). [AttributeContainer]() provides a lot of ```default``` methods to make creating your own implementation easier. [Attributes]() (see [API docs]()) provides handy utility methods for both [AttributeType]() and [NamedAttributeType]().
+The default [AttributeContainer]() implementation is [DefaultAttributeContainer](). [AttributeContainer]() provides a lot of ```default``` methods to make creating your own implementation easier.
 
 ### Creating a custom [ActionEngine]()
-The default [ActionEngine]() implementations and creating a custom one is covered in [[Picking an ActionEngine implementation]]. [Actions]() (see [API docs]()) provides handy utility methods for a variety of [Action]() related functionality.
+The default [ActionEngine]() implementations and creating a custom one is covered in [[Picking an ActionEngine implementation]].
 
 ### Creating a custom [EntityFactory]()
 The default [EntityFactory]() implementation is [DefaultEntityFactory]() - this factory uses the common pool engine (see [[Picking an ActionEngine implementation]]) and creates [DefaultEntity]() instances. The factory handles creating, transferring and killing entities so tree control starts here. [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
 
 ### Creating a custom [Entity]()
+The default [Entity]() implementation is [DefaultEntity]() (supplied by [DefaultEntityFactory]()). It is built using [DefaultAttributeContainer](), [DefaultEntityContainer](), [DefaultActionScheduler]() and [TagTypeSet]() - all ```protected``` fields. [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
 
 ### Creating a custom [EntityContainer]()
+The default [EntityContainer]() implementation is [DefaultEntityContainer]()
 
 ### Creating a custom [Taggable]()
+
+### Useful utilities
+* [Attributes]() (see [API docs]()) provides handy utility methods for both [AttributeType]() and [NamedAttributeType]().
+* [Actions]() (see [API docs]()) provides handy utility methods for a variety of [Action]() related functionality.
+* [Entities]() (see [API docs]()) provides utility methods for [Entity]() related functionality.
 
 ### Using the custom implementations
 
