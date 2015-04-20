@@ -10,13 +10,13 @@ AttributeContainer container = new DefaultAttributeContainer();
 ### Adding attributes
 Adding an attribute assigns a value to the name and type key. This will replace the previously associated value.
 ```java
-String previous = container.addAttribute("username", Attributes.STRING_TYPE, "Ellzord");
+String previous = container.setAttribute("username", Attributes.STRING_TYPE, "Ellzord");
 ```
 or
 ```java
-Optional<String> optPrevious = container.addOptAttribute("username", Attributes.STRING_TYPE, "Ellzord");
+Optional<String> optPrevious = container.setOptAttribute("username", Attributes.STRING_TYPE, "Ellzord");
 ```
-There are [NamedAttributeType](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/NamedAttributeType.java) equivalents: ```container.addAttribute(NamedAttributeType, Object)``` and ```container.addOptAttribute(NamedAttributeType, Object)```.
+There are [NamedAttributeType](https://github.com/Ellzord/JALSE/blob/master/JALSE/src/jalse/attributes/NamedAttributeType.java) equivalents: ```container.setAttribute(NamedAttributeType, Object)``` and ```container.setOptAttribute(NamedAttributeType, Object)```.
 
 ### Getting attributes
 Gets an attribute (if any) associated to the name and type key.
