@@ -1,5 +1,5 @@
 ### Overview
-JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/attributes), [entities](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/entities), [actions](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/actions) and [tags](https://github.com/Ellzord/JALSE/tree/master/JALSE/src/jalse/tags) and all of these components can be use individually.
+JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/attributes), [entities](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities), [actions](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions) and [tags](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/tags) and all of these components can be use individually.
 
 ### What are Attributes, Entities, Actions and Tags?
 * [[What are attributes?]]
