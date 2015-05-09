@@ -7,31 +7,22 @@ An [AttributeEvent](https://github.com/Ellzord/JALSE/blob/master/src/main/java/j
 ### Creating a listener
 [AttributeListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/AttributeListener.java)  is an ```interface``` with each method signifying a different trigger situation.
 ```java
-AttributeListener<String> listener = new AttributeListener<String>() {
-  
-    @Override
-    public void attributeAdded(final AttributeEvent<String> event) {
-      System.out.println(event.getValue());
-    }
+void attributeAdded(final AttributeEvent<T> event);
 
-    @Override
-    public void attributeChanged(final AttributeEvent<String> event) {}
+void attributeChanged(final AttributeEvent<T> event);
 
-    @Override
-    public void attributeRemoved(final AttributeEvent<String> event) {}
-};
+void attributeRemoved(final AttributeEvent<T> event);
 ```
-This listener outputs the attribute value to the console whenever an attribute is added. To avoid having to supply empty methods [AttributeAdapter](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/AttributeAdapter.java) is an ```abstract``` class that implements all of the methods from [AttributeListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/AttributeListener.java) (empty like above).
+To avoid having to supply empty dummy implementations of each method [AttributeListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/AttributeListener.java) methods are all ```default```. The below listener outputs the attribute value to the console whenever an attribute is added.
 ```java
-AttributeListener<String> listener = new AttributeAdapter<String>() {
+AttributeListener<String> listener = new AttributeListener<String>() {
 
     @Override
     public void attributeAdded(final AttributeEvent<String> event) {
       System.out.println(event.getValue());
     }
 }
-```
-This above is equivalent to the first listener defined. 
+``` 
 
 ### Adding a listener
 This will associate the listener to the supplied attribute name and type.
