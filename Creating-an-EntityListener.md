@@ -17,7 +17,7 @@ void entityTransferred(final EntityEvent event)
 ```
 To avoid having to supply empty dummy implementations of each method [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/EntityListener.java) methods are all ```default```. The below listener outputs the entity ID of every newly created entity:
 ```java
-EntityListener listener = new EntityAdapter() {
+EntityListener listener = new EntityListener() {
 
     @Override
     public void entityCreated(final EntityEvent event) {
