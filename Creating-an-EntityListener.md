@@ -7,24 +7,15 @@ An [EntityEvent](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jals
 ### Creating a listener
 [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/EntityListener.java) is an ```interface``` with each method signifying a different trigger situation.
 ```java
-EntityListener listener = new EntityListener() {
+void entityCreated(final EntityEvent event)
 
-    @Override
-    public void entityCreated(final EntityEvent event) {
-        System.out.println(event.getEntity().getID());
-    }
+void entityKilled(final EntityEvent event)
 
-    @Override
-    public void entityKilled(final EntityEvent event) {}
+void entityReceived(final EntityEvent event)
 
-    @Override
-    public void entityReceived(final EntityEvent event) {}
-
-    @Override
-    public void entityTransferred(final EntityEvent event) {}
-};
+void entityTransferred(final EntityEvent event)
 ```
-This listener outputs the entity ID of every newly created entity. To avoid having to supply empty methods [EntityAdapter](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/EntityAdapter.java) is an ```abstract``` class that implements all of the methods from [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/EntityListener.java) (empty like above).
+To avoid having to supply empty dummy implementations of each method [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/EntityListener.java) methods are all ```default```. The below listener outputs the entity ID of every newly created entity:
 ```java
 EntityListener listener = new EntityAdapter() {
 
@@ -34,7 +25,6 @@ EntityListener listener = new EntityAdapter() {
     }
 }
 ```
-This above is equivalent to the first listener defined. 
 
 ### Adding a listener
 This will associate the listener to the [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityContainer.java)
