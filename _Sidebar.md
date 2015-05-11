@@ -1,11 +1,11 @@
 **Getting Started**
 
-* [[Latest release binaries?]]
-* [[Building from source?]]
-* [[JALSE example projects?]]
-* [[Code snippets?]]
-* [[How to contribute?]]
-* [[Have a bug or question?]]
+* [[Getting the latest release]]
+* [[Building from source]]
+* [[JALSE example projects]]
+* [[Code snippets]]
+* [[Contributing]]
+* [[Reporting bugs and asking questions]]
 
 **How To Use**
 
