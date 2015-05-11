@@ -4,8 +4,8 @@
 * [[Building from source]]
 * [[JALSE example projects]]
 * [[Code snippets]]
-* [[Contributing]]
-* [[Reporting bugs and asking questions]]
+* [[How to contribute]]
+* [[Have bugs or questions?]]
 
 **How To Use**
 
@@ -38,4 +38,4 @@
 
 **Misc**
 
-* [[Technology that powers JALSE|jalse-technology-stack]]
+* [[Technologies that power JALSE]]
