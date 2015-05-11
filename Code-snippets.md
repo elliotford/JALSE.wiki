@@ -1,8 +1,12 @@
 * [Creating and using a simple entity type](#snippet-1)
 * [Feeding all animals (not just the birds)](#snippet-2)
+* [Replacing fallen enemies](#snippet-3)
+* [Adrenaline when life is at risk](#snippet-4)
+* [Managing a crash landing](#snippet-5)
+* [On the fly values](#snippet-6)
 
 
-**Creating and using a simple entity type** <a id="snippet-1"></a>
+<a name="snippet-1"></a> **Creating and using a simple entity type** 
 ```java
 public interface Friend extends Entity {
 
@@ -19,7 +23,7 @@ f.setName("Ellzord");
 System.out.println(f.getName());
 ```
 
-**Feeding all animals (not just the birds)** <a id="snippet-2"></a>
+<a name="snippet-2"></a> **Feeding all animals (not just the birds)**
 ```java
 public interface Animal extends Entity{}
 public interface FlyingAnimal extends Animal{}
@@ -29,7 +33,7 @@ public interface FlyingAnimal extends Animal{}
 jalse.streamEntitiesOfType(Animal.class).foreach(/* Feed */);
 ```
 
-Replacing fallen enemies:
+<a name="snippet-3"></a> **Replacing fallen enemies**
 ```java
 jalse.addEntityListener(new EntityListener() {
 
@@ -41,7 +45,7 @@ jalse.addEntityListener(new EntityListener() {
 });
 ```
 
-Adrenaline when life is at risk:
+<a name="snippet-4"></a> **Adrenaline when life is at risk**
 ```java
 entity.addAttributeListener("danger", Attributes.BOOLEAN_TYPE, new AttributeListener<Boolean>(){
 
@@ -53,7 +57,7 @@ entity.addAttributeListener("danger", Attributes.BOOLEAN_TYPE, new AttributeList
 });
 ```
 
-Managing a crash landing:
+<a name="snippet-5"></a> **Managing a crash landing**
 ```java
 StrandedSurvivors living = jalse.newEntity(StrandedSurvivors.class);
 for (int i = 0; i < 10; i++) {
@@ -68,7 +72,7 @@ living.scheduleForActor(new Action<StrandedSurvivors>() {
 }, 0, 1, TimeUnit.SECONDS);
 ```
 
-On the fly values:
+<a name="snippet-6"></a> **On the fly values**
 ```java
 entity.setAttribute("falling", Attributes.BOOLEAN_TYPE, true);
 
