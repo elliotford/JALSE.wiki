@@ -1,5 +1,3 @@
-[[Home]]
-
 **Getting Started**
 
 * [[Latest release binaries?]]
@@ -11,12 +9,12 @@
 
 **How To Use**
 
-* **Attributes**
+* Attributes
   * [[What are attributes?]]
   * [[Creating an AttributeType]]
   * [[Adding, getting and removing attributes]]
   * [[Creating an AttributeListener]]
-* **Entities**
+* Entities
   * [[What is an Entity?]]
   * [[Creating an Entity type]]
   * [[Creating, getting and killing entities]]
@@ -24,16 +22,16 @@
   * [[Creating an EntityListener]]
   * [[What is an EntityFactory]]
   * [[Walking the Entity tree]]
-* **Actions**
+* Actions
   * [[What is an Action?]]
   * [[Creating an Action]]
   * [[Picking an ActionEngine implementation]]
   * [[Scheduling, awaiting and cancelling actions]]
   * [[Using an ActionScheduler]]
   * [[Building multi-actions]]
-* **Tags**
+* Tags
   * [[What is a Tag?]]  
-* **JALSE**
+* JALSE
   * [[What is a JALSE?]]
   * [[Building a JALSE instance]]
   * [[Extending or customising JALSE]]
