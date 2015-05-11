@@ -1,0 +1,20 @@
+## Maven central
+JALSE releases (and SNAPSHOTs) are published to Maven central (http://search.maven.org/).
+
+Example for Maven:
+```xml
+<dependency>
+    <groupId>com.github.ellzord</groupId>
+    <artifactId>JALSE</artifactId>
+    <version>1.0.4</version>
+</dependency>
+```
+
+Example for Gradle:
+```
+compile 'com.github.ellzord:JALSE:1.0.4'
+```
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.ellzord/JALSE/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.ellzord/JALSE/)
+
+## GitHub releases
+The same content published to Maven central is also uploaded to GitHub releases (https://github.com/Ellzord/JALSE/releases).
