@@ -4,7 +4,7 @@
 
 ### Example code
 
-### What are the key JALSE classes?
+### What are the key classes?
 * [[What is a JALSE instance?]]
 * [[What are attributes?]]
 * [[What is an Entity?]]
