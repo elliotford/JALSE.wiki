@@ -2,7 +2,7 @@
 
 * [[Getting the latest release]]
 * [[Building from source]]
-* [[JALSE example projects]]
+* [[Example projects]]
 * [[Code snippets]]
 * [[How to contribute]]
 * [[Have bugs or questions?]]
@@ -37,6 +37,6 @@
 
 **Misc**
 
-* [[JALSE data model]]
-* [[Technologies that power JALSE]]
+* [[Class diagram]]
+* [[Technologies we use]]
 * [[Future changes]]
