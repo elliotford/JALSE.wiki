@@ -38,5 +38,5 @@
 **Misc**
 
 * [[JALSE data model]]
-* [[The future]]
 * [[Technologies that power JALSE]]
+* [[Future changes]]
