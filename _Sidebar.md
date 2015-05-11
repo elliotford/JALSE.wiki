@@ -8,12 +8,10 @@
 * [[Have bugs or questions?]]
 
 **How To Use**
-
-* Attributes
-  * [[What are attributes?]]
-  * [[Creating an AttributeType]]
-  * [[Adding, getting and removing attributes]]
-  * [[Creating an AttributeListener]]
+* JALSE
+  * [[What is a JALSE?]]
+  * [[Building a JALSE instance]]
+  * [[Extending or customising JALSE]]
 * Entities
   * [[What is an Entity?]]
   * [[Creating an Entity type]]
@@ -22,6 +20,11 @@
   * [[Creating an EntityListener]]
   * [[What is an EntityFactory]]
   * [[Walking the Entity tree]]
+* Attributes
+  * [[What are attributes?]]
+  * [[Creating an AttributeType]]
+  * [[Adding, getting and removing attributes]]
+  * [[Creating an AttributeListener]]
 * Actions
   * [[What is an Action?]]
   * [[Creating an Action]]
@@ -31,11 +34,9 @@
   * [[Building multi-actions]]
 * Tags
   * [[What is a Tag?]]  
-* JALSE
-  * [[What is a JALSE?]]
-  * [[Building a JALSE instance]]
-  * [[Extending or customising JALSE]]
 
 **Misc**
 
+* [[JALSE data model]]
+* [[The future]]
 * [[Technologies that power JALSE]]
