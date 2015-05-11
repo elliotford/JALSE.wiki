@@ -7,8 +7,10 @@ JALSE is spilt up into 4 major components [attributes](https://github.com/Ellzor
 * [[What is an Action?]]
 * [[What is a Tag?]]
 
-### Tree root
-[[What is a JALSE instance?]]
+### The tree
+When JALSE is used in its entirety it creates a tree-like data structure where the [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) instance (see [[What is a JALSE instance?]]) is the root and entities make up the branches and leaves. This is why both [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) and [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) are [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityContainer.java)s - they both hold entities!
+
+ 
 
 ### Model Key
 ![Model key](https://github.com/Ellzord/JALSE/blob/master/jalse-model-key.png)
