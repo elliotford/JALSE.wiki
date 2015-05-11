@@ -9,7 +9,7 @@
 
 **How To Use**
 * JALSE
-  * [[What is a JALSE?]]
+  * [[What is a JALSE instance?]]
   * [[Building a JALSE instance]]
   * [[Extending or customising JALSE]]
 * Entities
