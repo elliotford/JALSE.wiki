@@ -1,12 +1,19 @@
-### The present
-JALSE is currently on [Initial release](https://github.com/Ellzord/JALSE/milestones/Initial%20release). This release is JALSEs first release and involves producing a stable core framework that is well defined and documented.
+### Last major release (v1.0.0)
+JALSEs v1.0.0 [Initial release](https://github.com/Ellzord/JALSE/milestones/Initial%20release) was JALSEs first release and involved producing a stable core framework that is well defined and documented.
 
-JALSE is working towards [Utility release](https://github.com/Ellzord/JALSE/milestones/Utility%20release). This release mainly involves producing bolt-on utility libraries to make creating JALSE simulations easier. A remote [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionEngine.java) implementation and persistence API should be features for this.
+### Upcoming major release (v2.0.0)
+JALSE v2.0.0 [Utility release](https://github.com/Ellzord/JALSE/milestones/Utility%20release) mainly involves producing bolt-on utility libraries to make creating JALSE simulations easier.
 
-See the [milestones](https://github.com/Ellzord/JALSE/milestones) page for more information.
+Key changes:
+* [Remote JALSE server](https://github.com/Ellzord/JALSE/issues/50)
+* [EntityType annotation improvements](https://github.com/Ellzord/JALSE/issues/52)
+* [JALSE-Defaults project](https://github.com/Ellzord/JALSE/issues/14)
+* [Persistence API](https://github.com/Ellzord/JALSE/issues/44)
+* [JALSE plugin system](https://github.com/Ellzord/JALSE/issues/5)
+* New visual example simulations
+* Increased unit test coverage
 
-### The near future
-JALSE makes good use of the [issues](https://github.com/Ellzord/JALSE/issues) page for concerns as well as [Enhancements](https://github.com/Ellzord/JALSE/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement). Here you can see what is currently being worked or are being thought about - why not request something?
+Keep an eye on [issues](https://github.com/Ellzord/JALSE/issues) for more information.
 
 ### The distant future
-The aim is for the JALSE community to grow so the product can organically grow with it. The framework is generic and dynamic - this means it can be used for a variety of different situations but also means there may be a lot of ground work to get a simulation running smoothly. Libraries to support common use-cases would speed up development and increase popularity.
+The JALSE project is looking for more contributors (see [[How to contribute]]) to grow the community as well as evolving the code-base. When more of v2.0.0 is complete an open simulation project will be planned out and started.
