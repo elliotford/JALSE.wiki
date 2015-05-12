@@ -17,3 +17,5 @@ When JALSE is used in its entirety it creates a tree-like data structure where t
 
 ### Model
 ![Model](https://github.com/Ellzord/JALSE/blob/master/jalse-model.png)
+
+See [API doc](http://ellzord.github.io/JALSE/docs/)
