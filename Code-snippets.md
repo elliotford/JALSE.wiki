@@ -6,7 +6,7 @@
 * [Adding and removing attributes](#snippet-6)
 
 
-<a name="snippet-1"></a> **Creating and using a simple entity type** 
+<a name="snippet-1"></a> **Creating and using a simple Entity type** 
 ```java
 public interface Friend extends Entity {
 
