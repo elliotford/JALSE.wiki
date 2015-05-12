@@ -42,4 +42,5 @@
 * [[Class diagram]]
 * [[Technologies we use]]
 * [API docs](http://ellzord.github.io/JALSE/docs/)
+* [[Use cases]]
 * [[Future changes]]
