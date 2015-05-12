@@ -24,6 +24,6 @@ So make/update an issue, Fork [Ellzord/JALSE](https://github.com/Ellzord/JALSE/)
 ### Coding standards
 The JALSE project standards only apply to Java code at this point in time and are not well defined (currently). They were originally based upon the [Google Java Style](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
 
-For all those using **Eclipse** (recommended) please import the JALSE Java [Formatter]() and code [Clean-up](). These can be ran against the source directory before commit.
+For all those using **Eclipse** (recommended) please import the JALSE Java [Formatter](https://github.com/Ellzord/JALSE/blob/master/formatting/jalse_eclipse_java_formatter.xml) and code [Clean-up](https://github.com/Ellzord/JALSE/blob/master/formatting/jalse_eclipse_java_cleanup.xml). These can be ran against the source directory before commit.
 
 All files should use Unix line delimiter.
