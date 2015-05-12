@@ -1,5 +1,5 @@
 ## Welcome to the JALSE wiki!
-This is the wiki for [Ellzord/JALSE](https://github.com/Ellzord/JALSE). This wiki is designed to cover all aspects of JALSE but to create most simulations the default implementations are more than adequate. The examples how the default implementations can be used to create the data-model for your simulation without you having to provide more than the data-types and logic.
+This is the wiki for [Ellzord/JALSE](https://github.com/Ellzord/JALSE). This wiki is designed to cover all aspects of JALSE but to create most simulations the default implementations are more than adequate. The examples show how these default implementations can be used to create the model for your simulation without you having to provide more than the types and logic.
 
 ### Getting started
 * Download a release ([[Getting the latest release]])
