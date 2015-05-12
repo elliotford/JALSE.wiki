@@ -19,7 +19,7 @@ JALSE uses the Fork and Pull request git model (see [How to fork](https://help.g
 
 Try to ensure all code work has an issue that can be used to track its progress (avoids duplicating work). For large code changes (excluding examples) please state your desire to do the change before implementing it - what's good and bad for the project is always up for discussion.
 
-So make/update an issue, Fork [Ellzord/JALSE](https://github.com/Ellzord/JALSE/), import into **Eclipse** (see [[Building from source]]), **do your thing** and send me a Pull Request!
+So make/update an issue, Fork [Ellzord/JALSE](https://github.com/Ellzord/JALSE/), import into **Eclipse** (see [[Building from source]]), __*do your thing*__ and send me a Pull Request!
 
 ### Coding standards
 The JALSE project standards only apply to Java code at this point in time and are not well defined (currently). They were originally based upon the [Google Java Style](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
