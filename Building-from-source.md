@@ -3,4 +3,4 @@
 3. Optional: Create **Eclipse** project using **Gradle** ```./gradlew eclipse```
 4. Optional: Import project into **Eclipse** (see [Importing existing projects](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-importproject.htm))
 
-The Optional items are just for importing the JALSE project into your **Eclipse** workspace.
+The Optional items are just for importing the JALSE project into your **Eclipse** workspace. Step 1 can be skipped if using **Eclipse** git integration.
