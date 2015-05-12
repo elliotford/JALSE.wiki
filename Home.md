@@ -17,6 +17,8 @@ Then give entity types ([[Creating an Entity type]]) and attribute listeners ([[
 ### What are the core components?
 Check out the [[Class diagram]] to see how all the pieces come together!
 
+See [API doc](http://ellzord.github.io/JALSE/docs/) for specific package and class information.
+
 ### Changing what's under the hood
 By default JALSE works out of the box (both as a set of components and an entire system). JALSE was designed with separation and abstraction in mind so each of the core components can be used individually and your own implementations can be plugged in. See [[Extending or customising JALSE]] for more information.
 
