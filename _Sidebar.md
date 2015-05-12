@@ -1,3 +1,5 @@
+**[[Home]]**
+
 **Getting Started**
 
 * [[Getting the latest release]]
