@@ -1,9 +1,9 @@
-* [Creating and using a simple entity type](#snippet-1)
-* [Feeding all animals (not just the birds)](#snippet-2)
-* [Replacing fallen enemies](#snippet-3)
-* [Adrenaline when life is at risk](#snippet-4)
-* [Managing a crash landing](#snippet-5)
-* [On the fly values](#snippet-6)
+* [Creating and using a simple Entity type](#snippet-1)
+* [Filtering entities by type (using inheritance)](#snippet-2)
+* [Creating an EntityListener](#snippet-3)
+* [Creating an AttributeListener](#snippet-4)
+* [Creating and scheduling an Action](#snippet-5)
+* [Adding and removing attributes](#snippet-6)
 
 
 <a name="snippet-1"></a> **Creating and using a simple entity type** 
@@ -23,7 +23,7 @@ f.setName("Ellzord");
 System.out.println(f.getName());
 ```
 
-<a name="snippet-2"></a> **Feeding all animals (not just the birds)**
+<a name="snippet-2"></a> **Filtering entities by type (using inheritance)**
 ```java
 public interface Animal extends Entity{}
 public interface FlyingAnimal extends Animal{}
@@ -33,7 +33,7 @@ public interface FlyingAnimal extends Animal{}
 jalse.streamEntitiesOfType(Animal.class).foreach(/* Feed */);
 ```
 
-<a name="snippet-3"></a> **Replacing fallen enemies**
+<a name="snippet-3"></a> **Creating an EntityListener**
 ```java
 jalse.addEntityListener(new EntityListener() {
 
@@ -45,7 +45,7 @@ jalse.addEntityListener(new EntityListener() {
 });
 ```
 
-<a name="snippet-4"></a> **Adrenaline when life is at risk**
+<a name="snippet-4"></a> **Creating an AttributeListener**
 ```java
 entity.addAttributeListener("danger", Attributes.BOOLEAN_TYPE, new AttributeListener<Boolean>(){
 
@@ -57,7 +57,7 @@ entity.addAttributeListener("danger", Attributes.BOOLEAN_TYPE, new AttributeList
 });
 ```
 
-<a name="snippet-5"></a> **Managing a crash landing**
+<a name="snippet-5"></a> **Creating and scheduling an Action**
 ```java
 StrandedSurvivors living = jalse.newEntity(StrandedSurvivors.class);
 for (int i = 0; i < 10; i++) {
@@ -72,7 +72,7 @@ living.scheduleForActor(new Action<StrandedSurvivors>() {
 }, 0, 1, TimeUnit.SECONDS);
 ```
 
-<a name="snippet-6"></a> **On the fly values**
+<a name="snippet-6"></a> **Adding and removing attributes**
 ```java
 entity.setAttribute("falling", Attributes.BOOLEAN_TYPE, true);
 
