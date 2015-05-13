@@ -26,7 +26,7 @@ A very simple 2 player Pong implementation using Swing.
 ![Pong screenshot](https://github.com/Ellzord/JALSE-Pong/blob/master/screenshot.png)
 
 ### Add your own example
-If you have a JALSE project and want people to see it send me a request via [Issues](https://github.com/Ellzord/JALSE/issues).
+If you have a JALSE project and want people to see it send us a request via [Issues](https://github.com/Ellzord/JALSE/issues).
 
 ### Misc snippets
 Some interesting [[Code snippets]]!
