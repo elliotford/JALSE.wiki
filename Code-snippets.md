@@ -10,10 +10,10 @@
 ```java
 public interface Friend extends Entity {
 
-  @GetAttribute("name")
+  @GetAttribute
   String getName();
   
-  @SetAttribute("name")
+  @SetAttribute
   void setName(String name);
 }
 
