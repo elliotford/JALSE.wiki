@@ -1,27 +1,23 @@
 ### What is an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) type?
 This is a subclass of [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) (outlined below). An [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java)  type can be used to 'cast' an entity to a different type - allowing entities to be used in an OO fashion.
 
+By default when proxied (via [DefaultEntityProxyFactory](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/DefaultEntityProxyFactory.java)) [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) type methods are resolved into [EntityMethod]()s. This is done by [EntityFunctionResolver](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/functions/EntityFunctionResolver.java) which reads the annotations from the [Entity annotations](https://github.com/Ellzord/JALSE/tree/master/src/main/java/jalse/entities/annotations) package.
+
 ### What makes an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) type?
-An Entity type is a subclass of the ```interface``` [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) (see [EntityProxies API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/EntityProxies.html)).
+An Entity type is a subclass of the ```interface``` [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) (see [EntityFunctionResolver API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/functions/EntityFunctionResolver.html)).
 
-An [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) subclass can have the following method definitions: 
-  1. Setting an Attribute of type (will remove if argument passed is ```null```).
-  2. Getting an Attribute of type. 
-  3. Getting an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) as type. 
-  4. Creating a new [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) of type. 
-  5. Getting a [Set](http://docs.oracle.com/javase/8/docs/api/java/util/Set.html) of all of the child entities of or as type.
-  6. Getting a [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html) of all of the child entities of or as type.
-
-For an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) proxy to be created the type be validated: 
-  1. All attributes types must not be primitives (can be null).
-  2. Can only have super types that are (or are subclasses of) [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java). 
-  3. Must only contain default or annotated methods:
-    * [SetAttribute](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/SetAttribute.java) 
-    * [GetAttribute](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/GetAttribute.java)
-    * [GetEntity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/GetEntity.java)
-    * [NewEntity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/NewEntity.java)
-    * [GetEntities](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/GetEntities.java)
-    * [StreamEntities](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/StreamEntities.java)
+An [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) type must be a subclass of [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) or another [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) type (```interface```). As well as ```default``` methods the following methods with annotations will resolve:
+  * [SetAttribute](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/SetAttribute.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/SetAttribute.html))
+  * [GetAttribute](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/GetAttribute.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/GetAttribute.html))
+  * [GetEntity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/GetEntity.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/GetEntity.html))
+  * [NewEntity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/NewEntity.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/NewEntity.html))
+  * [GetEntities](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/GetEntities.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/GetEntities.html))
+  * [StreamEntities](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/StreamEntities.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/StreamEntities.html))
+  * [KillEntity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/KillEntity.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/KillEntity.html))
+  * [KillEntities](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/KillEntities.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/KillEntities.html))
+  * [UnmarkAsType](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/UnmarkAsType.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/UnmarkAsType.html))
+  * [MarkAsType](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/MarkAsType.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/MarkAsType.html))
+  * [ScheduleForActor](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/annotations/ScheduleForActor.java) ([API docs](http://ellzord.github.io/JALSE/docs/jalse/entities/annotations/ScheduleForActor.html))
 
 ### Example [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) types
 The most basic types can be used to mark or group entities for processing - so require no methods at all.
@@ -34,10 +30,10 @@ Entity types can be bean-like with getters and setters.
 ```java
 public interface Friend extends Entity {
 
-  @GetAttribute("name")
+  @GetAttribute
   String getName();
 
-  @SetAttribute("name")
+  @SetAttribute
   void setName(String name);
 }
 ```
@@ -54,6 +50,15 @@ public interface FriendshipCircle extends Entity {
 
   @NewEntity
   Friend newFriend();
+
+  @KillEntities
+  void killFriends();
+
+  @KillEntity
+  boolean killFriend(UUID id);
+
+  @GetEntity
+  Friend getFriend(UUID id);
 }
 ```
 
