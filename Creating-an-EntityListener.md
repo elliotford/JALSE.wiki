@@ -38,14 +38,14 @@ container.addEntityListener(listener);
 ### Removing a listener
 This is disassociate the listener from the container.
 ```java
-EntityContainer listener = /* See above */
+EntityListener listener = /* See above */
 
 EntityContainer container = /* See above */
 container.removeEntityListener(listener);
 ```
 
 ### Using multiple listeners
-EntityContainer offers similar management of [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityListener.java)s as is does to entities.
+[EntityContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityContainer.java) offers similar management of [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityListener.java)s as is does to entities.
 
 All listeners: ```container.getEntityListeners()```
 
