@@ -87,6 +87,8 @@ Marked entities can be used to filter entities of that type:
 jalse.streamEntitiesOfType(Animal.class).forEach(/* feed */);
 ```
 
+Marking and unmarking entities with different types trigger [EntityTypeEvent](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityTypeEvent.java)s (see [[Creating an EntityTypeListener]]).
+
 ## 'casting' an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) as type.
 Entities can be 'cast' to a particular type and used as such without error. This is because [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) type methods are translated into [AttributeContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/attributes/AttributeContainer.java) and [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityContainer.java) methods.
 ```java
