@@ -21,5 +21,3 @@ For some handy [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/ja
 * Unmodifiable [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityContainer.java)
 * Walk the [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) tree
 * Recursive operations on tree
-
-For recursive [EntityListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/EntityListener.java)s see [Listeners](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/listeners/Listeners.java) ([API docs for Listeners](http://ellzord.github.io/JALSE/docs/jalse/listeners/Listeners.html)).
