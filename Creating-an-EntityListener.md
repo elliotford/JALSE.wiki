@@ -40,7 +40,7 @@ This is disassociate the listener from the container.
 ```java
 EntityListener listener = /* See above */
 
-EntityContainer container = /* See above */
+EntityContainer container = /* Previously created container */
 container.removeEntityListener(listener);
 ```
 
