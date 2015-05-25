@@ -17,6 +17,7 @@
 * Entities
   * [[What is an Entity?]]
   * [[Creating an Entity type]]
+  * [[Creating an EntityTypeListener]]
   * [[Creating, getting and killing entities]]
   * [[Transferring an Entity]]
   * [[Creating an EntityListener]]
