@@ -40,7 +40,7 @@ Entity entity = /* Previously created entity */
 entity.removeEntityTypeListener(listener);
 ```
 ### Using multiple listeners
-[Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) offers multiple management of [EntityTypeListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityTypeListener.java)s.
+[Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) offers management of multiple [EntityTypeListener](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityTypeListener.java)s:
 
 All listeners: ```entity.getEntityTypeListeners()```
 
