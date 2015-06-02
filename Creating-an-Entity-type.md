@@ -106,3 +106,16 @@ or
 ```java
 FlyingAnimal fa = e.asType(FlyingAnimal.class(;
 ```
+
+## Multiple [Entity]() types
+Entities can have many types and these can be easily obtained:
+```java
+Set<Class<? extends Entity>> types = e.getMarkedAsTypes();
+
+Stream<Class<? extends Entity>> typeStream = e.streamMarkedAsTypes();
+```
+
+All types can also easily be dropped:
+```java
+e.unmarkAsAllTypes();
+```
