@@ -21,9 +21,13 @@ d76e96cb.. -> 520f2d45..: to I Hello Hello Hello.
 4b8ebffb.. -> ca675b37..: friend to you am Hello.
 ```
 
-### Swing Pong ([JALSE-Pong](https://github.com/Ellzord/JALSE-Pong))
+### Pong ([JALSE-Pong](https://github.com/Ellzord/JALSE-Pong))
 A very simple 2 player Pong implementation using Swing.
 ![Pong screenshot](https://github.com/Ellzord/JALSE-Pong/blob/master/screenshot.png)
+
+### RoboMop ([JALSE-RoboMop](https://github.com/Ellzord/JALSE-RoboMop))
+A simple robot mop that cleans the floor.
+![RoboMop screen capture](https://github.com/Ellzord/JALSE-RoboMop/blob/master/screencapture.gif)
 
 ### Add your own example
 If you have a JALSE project and want people to see it send us a request via [Issues](https://github.com/Ellzord/JALSE/issues).
