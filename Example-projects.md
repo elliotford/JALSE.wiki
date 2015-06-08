@@ -26,7 +26,7 @@ A very simple 2 player Pong implementation using Swing.
 ![Pong screenshot](https://github.com/Ellzord/JALSE-Pong/blob/master/screenshot.png)
 
 ### RoboMop ([JALSE-RoboMop](https://github.com/Ellzord/JALSE-RoboMop))
-A simple robot mop that cleans the floor.
+A small simulation of a robot mop that randomly cleans the floor.
 ![RoboMop screen capture](https://github.com/Ellzord/JALSE-RoboMop/blob/master/screencapture.gif)
 
 ### Add your own example
