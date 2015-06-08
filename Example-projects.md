@@ -31,7 +31,7 @@ A small simulation of a robot mop that randomly cleans the floor.
 
 ### Zombies ([JALSE-Zombies](https://github.com/Ellzord/JALSE-Zombies))
 A highly configurable zombie infection simulation.
-![Pong screenshot](https://github.com/Ellzord/JALSE-Zombies/blob/master/screenshot.png)
+![Zombies screenshot](https://github.com/Ellzord/JALSE-Zombies/blob/master/screenshot.png)
 
 ### Add your own example
 If you have a JALSE project and want people to see it send us a request via [Issues](https://github.com/Ellzord/JALSE/issues).
