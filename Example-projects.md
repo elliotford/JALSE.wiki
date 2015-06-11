@@ -23,7 +23,7 @@ d76e96cb.. -> 520f2d45..: to I Hello Hello Hello.
 
 ### Pong ([JALSE-Pong](https://github.com/Ellzord/JALSE-Pong))
 A very simple 2 player Pong implementation using Swing.
-![Pong screenshot](https://github.com/Ellzord/JALSE-Pong/blob/master/screenshot.png)
+![Pong screen capture](https://github.com/Ellzord/JALSE-Pong/blob/master/screencapture.gif)
 
 ### RoboMop ([JALSE-RoboMop](https://github.com/Ellzord/JALSE-RoboMop))
 A small simulation of a robot mop that randomly cleans the floor.
@@ -31,7 +31,7 @@ A small simulation of a robot mop that randomly cleans the floor.
 
 ### Zombies ([JALSE-Zombies](https://github.com/Ellzord/JALSE-Zombies))
 A highly configurable zombie infection simulation.
-![Zombies screenshot](https://github.com/Ellzord/JALSE-Zombies/blob/master/screenshot.png)
+![Zombies screen capture](https://github.com/Ellzord/JALSE-Zombies/blob/master/screencapture.gif)
 
 ### Add your own example
 If you have a JALSE project and want people to see it send us a request via [Issues](https://github.com/Ellzord/JALSE/issues).
