@@ -13,9 +13,9 @@ An [ActionScheduler](https://github.com/Ellzord/JALSE/blob/master/src/main/java/
 
 ### Useful utility methods
 For some handy [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java) related methods see [Actions](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Actions.java) ([API docs for Actions](http://ellzord.github.io/JALSE/docs/jalse/actions/Actions.html)):
-* Unmodifiable [MutableActionBindings](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionBindings.java)
-* Unmodifiable [MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java)
+* Unmodifiable [ActionBindings](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionBindings.java)
+* Unschedulable [SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java)
 * Unmodifiable [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionEngine.java)
-* Empty [MutableActionBindings](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionBindings.java)
-* Empty [MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java)
+* Empty [ActionBindings](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionBindings.java)
+* Empty [SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java)
 * Empty [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionEngine.java)
