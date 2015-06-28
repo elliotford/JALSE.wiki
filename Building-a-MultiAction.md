@@ -21,3 +21,4 @@ multi.add(new ActionOperation<>(OperationType.SCHEDULE, /* Action */));
 ```java
 MultiAction<?> multi = new MultiAction.Builder<?>().addPerform(/* Action */).addSchedule(/* Action */).build();
 ```
+For simple chains there is also: ```MultiAction.buildChain(/* Actions */)```
