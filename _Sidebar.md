@@ -34,7 +34,7 @@
   * [[Picking an ActionEngine implementation]]
   * [[Scheduling, awaiting and cancelling actions]]
   * [[Using an ActionScheduler]]
-  * [[Building multi-actions]]
+  * [[Building a MultiAction]]
 * Tags
   * [[What is a Tag?]]  
 
