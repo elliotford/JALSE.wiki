@@ -2,7 +2,7 @@
 A [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) instance is the root of the tree - this can be used to create the top level entities, process the entire tree and control the [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionEngine.java) (see [[What is a JALSE instance?]] for more information).
 
 ```java
-JALSEBuilder builder = JALSEBuilder.newBuilder();
+DefaultJALSE.Builder builder = new DefaultJALSE.Builder();
 ```
 
 ### Setting the ID
@@ -59,14 +59,5 @@ builder.setCommonPoolEngine();
 ### Building the instance
 Below is an example of building a [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) instance using a random ID, [ThreadPoolActionEngine](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ThreadPoolActionEngine.java) with 8 threads and an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) limit of 50:
 ```java
-JALSE jalse = JALSEBuilder.newBuilder().setRandomID().setThreadPoolEngine().setParallelism(8).setEntityLimit(50).build();
+JALSE jalse = new DefaultJALSE.Builder.setRandomID().setThreadPoolEngine().setParallelism(8).setEntityLimit(50).build();
 ```
-
-### Building default instances
-All of the [JALSEBuilder](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSEBuilder.java) (see [API docs](http://ellzord.github.io/JALSE/docs/jalse/JALSEBuilder.html)) default build configurations use a random ID with no [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java) limit but different [ActionEngine](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionEngine.java)s.
-
-Common pool engine: ```JALSEBuilder.buildCommonPoolJALSE()```
-
-Manual engine: ```JALSEBuilder.buildManualJALSE()```
-
-Thread pool engine (single thread): ```JALSEBuilder.buildSingleThreadedJALSE()```
