@@ -10,21 +10,21 @@ There are several default [ActionEngine](https://github.com/Ellzord/JALSE/blob/m
 ActionEngine engine = ForkJoinActionEngine.commonPoolEngine();
 ```
 
-### Creating a [MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java)
-A [MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java) is constructed for an [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java) and it is used for binding information, scheduling, awaiting and cancelling execution. Here the context is created:
+### Creating a [SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java)
+A [SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java) is constructed for an [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java) and it is used for binding information, scheduling, awaiting and cancelling execution. Here the context is created:
 ```java
 Action<?> action = /* Some action */
-MutableActionContext<?> context = engine.newContext(action);
+SchedulableActionContext<?> context = engine.newContext(action);
 ```
 
 A context can also be created referencing a specific actor (typed):
 ```java
 Action<String> strAction = /* Some action */
-MutableActionContext<String> context = engine.newContext(action, "Ellzord");
+SchedulableActionContext<String> context = engine.newContext(action, "Ellzord");
 ```
 
 ### Binding in additional information
-[MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java) is a subclass of [MutableActionBindings](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionBindings.java) so information can be bound directly to the context (key-value pairs):
+[SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java) is a subclass of [ActionBindings](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionBindings.java) so information can be bound directly to the context (key-value pairs):
 ```java
 context.put("framework", "JALSE");
 ```
@@ -35,7 +35,7 @@ engine.putInBindings("framework", "JALSE");
 This is most useful for information not unique to a specific [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java) instance but many.
 
 ### Scheduling an [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java)
-The [MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java) set all of the execution parameters before scheduling the [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java). This includes initial delay ```context.setInitialDelay(long, TimeUnit)``` and repeat period ```context.setPeriod(long, TimeUnit)```. The [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java) can be scheduled as shown below:
+The [SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java) set all of the execution parameters before scheduling the [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java). This includes initial delay ```context.setInitialDelay(long, TimeUnit)``` and repeat period ```context.setPeriod(long, TimeUnit)```. The [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java) can be scheduled as shown below:
 ```java
 context.schedule();
 ````
