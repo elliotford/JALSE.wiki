@@ -7,13 +7,13 @@ Example for Maven:
 <dependency>
     <groupId>com.github.ellzord</groupId>
     <artifactId>JALSE</artifactId>
-    <version>1.0.9</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
 Example for Gradle:
 ```
-compile 'com.github.ellzord:JALSE:1.0.9'
+compile 'com.github.ellzord:JALSE:1.1.0'
 ```
 
 ## GitHub releases [![GitHub release](https://img.shields.io/github/release/Ellzord/JALSE.svg)](https://github.com/Ellzord/JALSE/releases)
