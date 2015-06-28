@@ -8,7 +8,7 @@ ActionScheduler<String> scheduler = new DefaultActionScheduler<>("Ellzord");
 ```
 
 ### Scheduling [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java)s for an actor
-Scheduling [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java)s using an [MutableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/MutableActionContext.java) provides the same execution control that is reflected in [ActionScheduler](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionScheduler.java)'s ```schedule(...)``` methods. Every one of these methods will schedule the action with the actor bound.
+Scheduling [Action](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/Action.java)s using an [SchedulableActionContext](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/SchedulableActionContext.java) provides the same execution control that is reflected in [ActionScheduler](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/actions/ActionScheduler.java)'s ```schedule(...)``` methods. Every one of these methods will schedule the action with the actor bound.
 
 ```java
  // Immediately schedule action
