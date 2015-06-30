@@ -49,7 +49,7 @@ Entities can manage other entities (which may be typed).
 ```java
 public interface FriendshipCircle extends Entity {
 
-  @StreamEnitites
+  @StreamEntities
   Stream<Friend> streamFriends();
 
   @GetEntities
