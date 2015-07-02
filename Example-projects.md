@@ -31,8 +31,13 @@ A small simulation of a robot mop that randomly cleans the floor.
 
 ### Zombies ([JALSE-Zombies](https://github.com/Ellzord/JALSE-Zombies))
 A highly configurable zombie infection simulation.
+Repository transferred by [@wlmiller](https://github.com/wlmiller)!
 ![Zombies screen capture](https://github.com/Ellzord/JALSE-Zombies/blob/master/screencapture.gif)
 
+### Life ([JALSE-Life](https://github.com/Ellzord/JALSE-Life))
+A Conway's game of life simulation.
+Repository transferred by [@Dting](https://github.com/dting)!
+![Life screen capture](https://github.com/Ellzord/JALSE-Life/blob/master/screencapture.gif)
 ### Add your own example
 If you have a JALSE project and want people to see it send us a request via [Issues](https://github.com/Ellzord/JALSE/issues).
 
