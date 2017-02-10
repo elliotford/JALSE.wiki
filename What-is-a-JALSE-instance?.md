@@ -3,8 +3,8 @@ A [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE
 
 [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) is an [EntityContainer](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/EntityContainer.java) so can be the direct parent of an [Entity](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/entities/Entity.java).
 
-### What is a [JALSEBuilder](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSEBuilder.java)?
-JALSE is designed to work out of the box but be abstract enough that custom implementations can be used. [JALSEBuilder](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSEBuilder.java) can be used to configure (or replace) the default implementations and build a [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) instance. This allows the default implementations to be used easily and support a range of different situations (see [[Building a JALSE instance]]).
+### What is [DefaultJALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/DefaultJALSE.java)?
+JALSE is designed to work out of the box but be customisable enough to suit different use-cases. [DefaultJALSE.Builder](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/DefaultJALSE.java) can be used to configure (or replace) the default implementations and build a [JALSE](https://github.com/Ellzord/JALSE/blob/master/src/main/java/jalse/JALSE.java) instance. This allows the default implementations to be used easily and support a range of different situations (see [[Building a JALSE instance]]).
 
 ### Additional information
 For more information about creating and using custom JALSE implementations see [[Extending or customising JALSE]].
