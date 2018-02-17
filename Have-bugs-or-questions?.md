@@ -11,7 +11,7 @@ When raising a bug try to include as much information as possible - such as:
 * Code snippets
 
 ### Questions
-Like everything else questions go into the issue tracker. We operate a no stupid questions policy and we are open to students joining in. If you feel you cannot post it in issues you can email me directly: ```ElliotFord@Live.co.uk```
+Like everything else questions go into the issue tracker. We operate a no stupid questions policy and we are open to students joining in. If you feel you cannot post it in issues you can email me directly: ```ElliotFord<at>Live.co.uk```
 
 We also have a Gitter chatroom at https://gitter.im/Ellzord/JALSE for more casual or aimless chat!
 
